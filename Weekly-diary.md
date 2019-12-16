@@ -1,7 +1,38 @@
 # Week 1 
 ## Eefje
- * plymouth
+
 ## Liam
 
 ## Jorden
-  *plymouth
+
+
+# Week 2 
+## Eefje
+
+## Liam
+
+## Jorden
+
+
+# Week 2 
+## Eefje
+
+## Liam
+
+## Jorden
+
+
+# Week 2 
+## Eefje
+
+## Liam
+
+## Jorden
+
+
+# Week 2 
+## Eefje
+
+## Liam
+
+## Jorden
