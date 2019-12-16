@@ -1,1 +1,6 @@
-Welcome to the Project-Mobile-Groep-5 wiki!
+# Week 1 
+## Eefje
+
+## Liam
+
+## Jorden
