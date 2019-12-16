@@ -34,7 +34,7 @@
 # Week 5
 ## Eefje
 * niet geod gewerkt
-*kleine template veranderingen in spelen
+* kleine template veranderingen in spelen
 
 ## Liam
 
