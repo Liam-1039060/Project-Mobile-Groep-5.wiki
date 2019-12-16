@@ -2,7 +2,9 @@
 ## Eefje
  * plymouth
 ## Liam
-
+ * Ik heb een begin gemaakt aan de applicatie. Het is me gelukt een splash screen werkende te krijgen die voldoet aan de 
+   Eisen. De andere projectleden zaten om deze tijd in Engeland, dus ze hebben gewerkt aan hun eigen versie van de 
+   applicatie.
 ## Jorden
  * plymouth
 
@@ -10,10 +12,11 @@
 ## Eefje
  * plymouth
 ## Liam
-
+ * Deze week heb ik gewerkt aan de layout van de app, inclusief hoofdmenu en categoriescherm. Ik heb diverse layout styles 
+   uitgetest, en uiteindelijk heb ik gebruik gemaakt van een Linear layout binnen een Constraint layout. De andere 
+   projectleden zaten om deze tijd nog steeds in Engeland, dus ze hebben gewerkt aan hun eigen versie van de applicatie.
 ## Jorden
  * plymouth
-
 
 # Week 3 
 ## Eefje
