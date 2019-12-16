@@ -20,17 +20,18 @@
 
 # Week 3 
 ## Eefje
-  *ik ene arparte app gehad deze had een speelen een oefen template scherm veer kon je door de hele app zonder  problemen en hd je een goeie opmaak
+ * ik ene arparte app gehad deze had een speelen een oefen template scherm veer kon je door de hele app zonder  problemen 
+ en hd je een goeie opmaak
 ## Liam
-
+ * Deze week heb ik een beetje geëxperimenteerd met de style van de app, zoals kleuren en lettertypes toevoegen. Ook heb ik een menubalk toegevoegd aan de pagina's inclusief back button. Verder heb ik de afbeeldingen en geluidsbestanden geïmporteerd.
 ## Jorden
 
 
 # Week 4
 ## Eefje
-*  Je kan nu swipen met hardcode door de  catogorienen
+ * Je kan nu swipen met hardcode door de  catogorienen
 ## Liam
-
+ * Deze week hebben we als projectgroep besloten om verder te gaan met 1 applicatie i.p.v. 3 aparte projecten. We hebben gekozen om verder te gaan met mijn applicatie. Zelf heb ik als code alle categorie buttons toegevoegd met dummy categorie schermen. De dieren categorie heeft een werkende oefen pagina met vertalingen, afbeeldingen en geluiden.
 ## Jorden
 
 
