@@ -41,5 +41,33 @@
 * kleine template veranderingen in spelen
 
 ## Liam
+* Deze week heb ik een beetje gewerkt aan het opschonen van wat kleine puntjes van de website, zoals id en variabele namen. Ook ben ik begonnen met het opzetten van een database, waar alle gegevens per categorie in komen te staan. Dit scheelt ruimte op de lokale applicatie
+
+## Jorden
+
+# Week 6 + Week 7
+## Vakantie
+
+# Week 8
+## Eefje
+
+## Liam
+* Ik heb Jorden de taak gegeven om te werken aan een verbeterd design voor de applicatie, en zijn voortgang verloopt aardig. Zelf ben ik nog steeds bezig met het opzetten van een database, maar de voortgang daarvoor loopt niet lekker i.v.m. examens.
+
+## Jorden
+
+# Week 9
+## Eefje
+
+## Liam
+* De voortgang voor de database verloopt nog steeds niet helemaal goed, vanwege examendruk en het feit dat het bijzonder ingewikkeld is. Volgende week doe ik nog een poging, maar als het dan nog steeds niet lukt gaan we het idee schrappen.
+
+## Jorden
+
+# Week 10
+## Eefje
+
+## Liam
+* Deze week zijn we gezamenlijk begonnen aan de afronding van het gehele project. Onze taken zijn: Het koppelen van een database, alle gegevens van oefenmodus invoegen, speelmodus werkende krijgen inclusief resultaten en tot slot het design van alle pagina's afronden.
 
 ## Jorden
