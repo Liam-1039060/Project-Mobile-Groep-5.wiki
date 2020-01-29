@@ -52,6 +52,7 @@ Main view gestyled naar het design. buttons met veel moeite een design gegeven.
 
 # Week 8
 ## Eefje
+* ik heb gewerkt aan de spel constructie maa was erg druk voor examens en hoge school
 
 ## Liam
 * Ik heb Jorden de taak gegeven om te werken aan een verbeterd design voor de applicatie, en zijn voortgang verloopt aardig. Zelf ben ik nog steeds bezig met het opzetten van een database, maar de voortgang daarvoor loopt niet lekker i.v.m. examens.
@@ -61,7 +62,7 @@ Ik heb deze prachtige week gewerkt aan een terug button. (na uren proberen heb i
 
 # Week 9
 ## Eefje
-
+ * vedergegaan met spelen maar door examens nog  geen goeie tijd gehad en hogere school
 ## Liam
 * De voortgang voor de database verloopt nog steeds niet helemaal goed, vanwege examendruk en het feit dat het bijzonder ingewikkeld is. Volgende week doe ik nog een poging, maar als het dan nog steeds niet lukt gaan we het idee schrappen.
 
@@ -70,7 +71,7 @@ Het design staat nu op alle pagina's.
 
 # Week 10
 ## Eefje
-
+* vedergegaan met spelen maar door examens nog  geen goeie tijd gehad en hogere school
 ## Liam
 * Deze week zijn we gezamenlijk begonnen aan de afronding van het gehele project. Onze taken zijn: Het koppelen van een database, alle gegevens van oefenmodus invoegen, speelmodus werkende krijgen inclusief resultaten en tot slot het design van alle pagina's afronden.
 
