@@ -25,7 +25,7 @@
 ## Liam
  * Deze week heb ik een beetje geëxperimenteerd met de style van de app, zoals kleuren en lettertypes toevoegen. Ook heb ik een menubalk toegevoegd aan de pagina's inclusief back button. Verder heb ik de afbeeldingen en geluidsbestanden geïmporteerd.
 ## Jorden
-
+Design gemaakt in Adobe XD.
 
 # Week 4
 ## Eefje
@@ -33,7 +33,7 @@
 ## Liam
  * Deze week hebben we als projectgroep besloten om verder te gaan met 1 applicatie i.p.v. 3 aparte projecten. We hebben gekozen om verder te gaan met mijn applicatie. Zelf heb ik als code alle categorie buttons toegevoegd met dummy categorie schermen. De dieren categorie heeft een werkende oefen pagina met vertalingen, afbeeldingen en geluiden.
 ## Jorden
-
+Begonnen met de realisatie van het design. background in photoshop gemaakt. 
 
 # Week 5
 ## Eefje
@@ -41,9 +41,11 @@
 * kleine template veranderingen in spelen
 
 ## Liam
-* Deze week heb ik een beetje gewerkt aan het opschonen van wat kleine puntjes van de website, zoals id en variabele namen. Ook ben ik begonnen met het opzetten van een database, waar alle gegevens per categorie in komen te staan. Dit scheelt ruimte op de lokale applicatie
+* Deze week heb ik een beetje gewerkt aan het opschonen van wat kleine puntjes van de app, zoals id en variabele namen. Ook ben ik begonnen met het opzetten van een database, waar alle gegevens per categorie in komen te staan. Dit scheelt ruimte op de lokale applicatie
 
 ## Jorden
+Main view gestyled naar het design. buttons met veel moeite een design gegeven. 
+(bleek niet zo moeilijk te zijn.)
 
 # Week 6 + Week 7
 ## Vakantie
@@ -55,6 +57,7 @@
 * Ik heb Jorden de taak gegeven om te werken aan een verbeterd design voor de applicatie, en zijn voortgang verloopt aardig. Zelf ben ik nog steeds bezig met het opzetten van een database, maar de voortgang daarvoor loopt niet lekker i.v.m. examens.
 
 ## Jorden
+Ik heb deze prachtige week gewerkt aan een terug button. (na uren proberen heb ik de button werkend. alleen via github is al die code foetsie. I_I)
 
 # Week 9
 ## Eefje
@@ -63,6 +66,7 @@
 * De voortgang voor de database verloopt nog steeds niet helemaal goed, vanwege examendruk en het feit dat het bijzonder ingewikkeld is. Volgende week doe ik nog een poging, maar als het dan nog steeds niet lukt gaan we het idee schrappen.
 
 ## Jorden
+Het design staat nu op alle pagina's.
 
 # Week 10
 ## Eefje
@@ -71,3 +75,4 @@
 * Deze week zijn we gezamenlijk begonnen aan de afronding van het gehele project. Onze taken zijn: Het koppelen van een database, alle gegevens van oefenmodus invoegen, speelmodus werkende krijgen inclusief resultaten en tot slot het design van alle pagina's afronden.
 
 ## Jorden
+Wat liam zegt.
